@@ -29,6 +29,7 @@ import {
 } from "recharts";
 
 import { COMMAND_CENTRE_NAV, type ModuleStatus } from "./sidebar-config";
+import { UsersRolesPanel } from "./users-roles-panel";
 import { VerificationReviewPanel } from "./verification-panel";
 
 const API_BASE =
@@ -396,6 +397,7 @@ export function CommandCentre() {
         )}
 
         {activeId === "verification" && <VerificationReviewPanel token={token} />}
+        {activeId === "rbac" && <UsersRolesPanel token={token} />}
 
         {/* Inline Admin Sign-in Panel */}
         {showLogin && !token && (

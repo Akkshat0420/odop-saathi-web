@@ -136,7 +136,7 @@ export const COMMAND_CENTRE_NAV: NavGroup[] = [
     number: "09",
     title: "Platform Settings",
     items: [
-      { id: "rbac", label: "Users & Roles", icon: KeyRound, status: "planned" },
+      { id: "rbac", label: "Users & Roles", icon: KeyRound, status: "live" },
       { id: "system-health", label: "System Health", icon: Database, status: "live" },
       { id: "settings", label: "Integrations & API", icon: Settings, status: "planned" },
     ],

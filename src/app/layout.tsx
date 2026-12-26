@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Noto_Sans_Devanagari } from "next/font/google";
 
+import { LanguageProvider } from "@/components/i18n/language-provider";
 import { Footer } from "@/components/layout/footer";
 import { Navbar } from "@/components/layout/navbar";
 
@@ -33,9 +34,11 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${notoDevanagari.variable}`}>
       <body className="flex min-h-screen flex-col antialiased">
-        <Navbar />
-        <div className="flex-1">{children}</div>
-        <Footer />
+        <LanguageProvider>
+          <Navbar />
+          <div className="flex-1">{children}</div>
+          <Footer />
+        </LanguageProvider>
       </body>
     </html>
   );
