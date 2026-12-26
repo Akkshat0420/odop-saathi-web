@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  /* ODOP Saathi Design Tokens */
+  --color-forest: #123c32;
+  --color-forest-light: #1e5648;
+  --color-ivory: #f7f3ea;
+  --color-ivory-dark: #ede6d6;
+  --color-terracotta: #b9684d;
+  --color-gold: #c6a15b;
+  --color-charcoal: #242a28;
+  --color-sage: #dce7dd;
+
+  /* Typography */
+  --font-sans: var(--font-inter), var(--font-noto-devanagari), system-ui, sans-serif;
+  --font-devanagari: var(--font-noto-devanagari), var(--font-inter), sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+  }
+}
